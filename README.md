@@ -58,4 +58,6 @@ It also plans a Reel from an idea, reads your numbers after posting, and with `-
 
 Good first jobs are in [CONTRIBUTING.md](CONTRIBUTING.md). YouTube Shorts has its own: [shorts-xray](https://github.com/Mustafeez786/shorts-xray).
 
+For Telegram channels: [telegram-headcount](https://github.com/Mustafeez786/telegram-headcount).
+
 Made by Mustafeez Alam with Claude. MIT.
